@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.*?>
+
+<VBox xmlns="http://javafx.com/javafx"
+      xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.assignment9.GarmentSimulatorController"
+      spacing="20"
+      alignment="CENTER"
+      prefWidth="700"
+      prefHeight="400">
+
+    <Label text="Choose Outfit Style"/>
+
+    <ComboBox fx:id="styleBox" prefWidth="200"/>
+
+    <HBox spacing="20" alignment="CENTER">
+
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Top"/>
+            <ImageView fx:id="topView"/>
+        </VBox>
+
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Pants"/>
+            <ImageView fx:id="pantsView"/>
+        </VBox>
+
+        <VBox spacing="10" alignment="CENTER">
+            <Label text="Shoes"/>
+            <ImageView fx:id="shoesView"/>
+        </VBox>
+
+    </HBox>
+
+</VBox>
